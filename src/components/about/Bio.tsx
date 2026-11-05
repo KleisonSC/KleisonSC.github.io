@@ -22,8 +22,9 @@ export function Bio() {
           </Reveal>
         </div>
 
-        {/* Parallax statue — decorative, sits to the side on desktop */}
-        <div className="mx-auto hidden h-80 w-56 md:block">
+        {/* Parallax + breathing statue — decorative; centered on mobile, to
+            the side on desktop. */}
+        <div className="mx-auto h-72 w-52 sm:h-80 sm:w-56">
           <StatueParallax />
         </div>
       </div>
