@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Kleison Silva — Civil Engineer",
+    "title": "Kleison Silva, Civil Engineer",
     "description": "Civil engineer specialized in pavement mechanics, materials science and computational modeling. Incoming PhD candidate at ÉTS Montréal."
   },
   "nav": {
     "home": "Home",
     "about": "About",
     "projects": "Projects",
+    "thesis": "Thesis",
     "phd": "PhD",
     "contact": "Contact",
     "downloadCv": "Download CV"
@@ -14,7 +15,7 @@
   "home": {
     "name": "KLEISON SILVA",
     "tagline": "Civil Engineer · Pavement Mechanics · Computational Modeling",
-    "subtitle": "PhD Candidate at ÉTS Montréal (incoming) — Winter 2027",
+    "subtitle": "PhD Candidate at ÉTS Montréal (incoming), Winter 2027",
     "viewProjects": "View Projects",
     "downloadCv": "Download CV",
     "highlights": {
@@ -95,12 +96,12 @@
         "desc": "Non-destructive characterization of pavement materials through ultrasonic wave propagation and frequency-response analysis."
       },
       "insa": {
-        "title": "Double Degree — Civil & Urban Engineering",
+        "title": "Double Degree, Civil & Urban Engineering",
         "org": "INSA Rennes · France",
         "desc": "Dual-degree engineering program extending the Brazilian curriculum with a European civil & urban engineering specialization."
       },
       "master": {
-        "title": "Master of Research — Design Engineering",
+        "title": "Master of Research, Design Engineering",
         "org": "INSA Rennes · France",
         "desc": "Research-oriented master's focused on design engineering and advanced modeling methods."
       },
@@ -110,18 +111,18 @@
         "desc": "Structural monitoring of highway pavements using non-destructive techniques (FWD), from field campaigns to deflection-basin interpretation."
       },
       "phd": {
-        "title": "PhD — Non-Destructive Pavement Evaluation",
+        "title": "PhD, Non-Destructive Pavement Evaluation",
         "org": "ÉTS Montréal · Canada",
         "desc": "Doctoral research on FWD-based auscultation of municipal pavements, including cold-recycled materials and freeze–thaw effects."
       }
     },
     "terminal": {
       "title": "Terminal",
-      "hint": "An interactive shell — try 'help', 'whoami' or 'projects'.",
+      "hint": "An interactive shell, try 'help', 'whoami' or 'projects'.",
       "welcome": "Welcome. This is an interactive résumé shell.",
-      "whoami": "Kleison Silva Carvalho — civil engineer · pavement mechanics · computational modeling. Currently between Brazil, France and (soon) Canada.",
-      "phd": "Starting Winter 2027 at ÉTS Montréal — non-destructive evaluation of municipal pavements (FWD, cold-recycled materials, freeze–thaw).",
-      "sudo": "nice try. permission denied — but I admire the curiosity.",
+      "whoami": "Kleison Silva Carvalho, civil engineer · pavement mechanics · computational modeling. Currently between Brazil, France and (soon) Canada.",
+      "phd": "Starting Winter 2027 at ÉTS Montréal, non-destructive evaluation of municipal pavements (FWD, cold-recycled materials, freeze–thaw).",
+      "sudo": "nice try. permission denied, but I admire the curiosity.",
       "notFound": "command not found. type 'help'."
     }
   },
@@ -182,10 +183,10 @@
   "phd": {
     "metaTitle": "PhD",
     "kicker": "// doctorate",
-    "title": "PhD Research — ÉTS Montréal",
+    "title": "PhD Research, ÉTS Montréal",
     "subtitle": "Non-Destructive Evaluation of Municipal Pavements",
     "status": "Starting Winter 2027",
-    "description": "Municipal road networks are critical infrastructure whose performance directly affects mobility. In Québec, aging pavements and harsh climatic conditions make improved diagnostic methods essential for planning rehabilitation. This project focuses on non-destructive auscultation techniques — particularly the Falling Weight Deflectometer (FWD) — to better characterize the structural behavior of municipal pavements, including cold-recycled materials (grave-emulsion, foamed bitumen). Temperature variations with depth and freeze–thaw cycles are accounted for to improve interpretation and support decision-making.",
+    "description": "Municipal road networks are critical infrastructure whose performance directly affects mobility. In Québec, aging pavements and harsh climatic conditions make improved diagnostic methods essential for planning rehabilitation. This project focuses on non-destructive auscultation techniques, particularly the Falling Weight Deflectometer (FWD), to better characterize the structural behavior of municipal pavements, including cold-recycled materials (grave-emulsion, foamed bitumen). Temperature variations with depth and freeze–thaw cycles are accounted for to improve interpretation and support decision-making.",
     "axes": {
       "title": "Research Axes",
       "fwd": {
@@ -241,13 +242,97 @@
     },
     "log": {
       "title": "Log / Updates",
-      "hint": "A running changelog of the research — newest first.",
+      "hint": "A running changelog of the research, newest first.",
       "tags": {
         "milestone": "Milestone",
         "reading": "Reading",
         "experiment": "Experiment",
         "writing": "Writing"
       }
+    }
+  },
+  "thesis": {
+    "metaTitle": "Undergraduate Thesis",
+    "kicker": "// undergraduate thesis",
+    "title": "Influence of Voids on the Stiffness of Materials",
+    "subtitle": "Undergraduate final project (TCC), Civil Engineering, Universidade Federal do Ceará, 2026.",
+    "intro": {
+      "advisor": "Advisor: Prof. Dr. Lucas Babadopulos · UFC · defended December 2026",
+      "context": "Every real material carries voids, left by compaction, by curing or by a 3D printer, and those voids lower its stiffness. The puzzle is that the sensitivity differs widely from one material to the next: a single extra percent of voids can cost around one percent of the modulus in one case and more than ten percent in another. Void content alone does not explain that order-of-magnitude gap, and closing it is what this work is about.",
+      "objectiveLabel": "Objective",
+      "objective": "Analyse how void content affects the elastic modulus of asphalt mixtures, Portland concrete and 3D-printed PLA, through an integrated approach combining non-destructive testing, homogenization models and finite-element simulation.",
+      "materialsTitle": "Materials studied"
+    },
+    "materials": {
+      "asphalt": {
+        "title": "Asphalt mixtures",
+        "tag": "Thermo-viscoelastic",
+        "desc": "Voids left by compaction; the thermo-viscoelastic response is captured with the 2S2P1D model and time-temperature superposition."
+      },
+      "concrete": {
+        "title": "Portland concrete",
+        "tag": "Quasi-brittle",
+        "desc": "Open porosity measured by the saturated-mass method; the classic heterogeneous benchmark of a paste-and-aggregate matrix."
+      },
+      "pla": {
+        "title": "3D-printed PLA",
+        "tag": "Polymer",
+        "desc": "Voids set directly by the print infill ratio, which makes PLA an almost-homogeneous reference material."
+      }
+    },
+    "methodology": {
+      "title": "Methodology",
+      "lead": "Nine short animations walk through the study, from the underlying theory, through the experimental campaign, to the numerical modelling. Pick a step to play it.",
+      "ptNote": "The animations are in Portuguese.",
+      "phases": {
+        "theory": "Theoretical framework",
+        "experimental": "Experimental campaign",
+        "numerical": "Numerical modelling"
+      },
+      "steps": {
+        "porosity": { "title": "Porosity & effective stiffness", "desc": "How the fraction of voids lowers a material's effective stiffness, the question the whole study turns on." },
+        "homogenization": { "title": "Homogenization models", "desc": "Classical bounds and estimates (Voigt, Reuss, Hirsch and Mackenzie) that predict a composite's modulus from the properties of its phases." },
+        "viscoelasticity": { "title": "Viscoelastic behaviour", "desc": "Why asphalt's stiffness depends on loading time and temperature, expressed through the complex modulus and the phase angle." },
+        "model2s2p1d": { "title": "From simple models to 2S2P1D", "desc": "Building up from spring-and-dashpot elements to the 2S2P1D rheological model used for the mixtures." },
+        "tts": { "title": "Time-temperature superposition", "desc": "Collapsing the individual isotherms into a single master curve through the time-temperature superposition principle." },
+        "irt": { "title": "Impact resonance test (IRT)", "desc": "A fast, non-destructive test that reads a specimen's dynamic modulus from its resonant response to an impact." },
+        "signals": { "title": "Signal acquisition & processing", "desc": "Recording the impact signals and processing them into the frequency response function (FRF)." },
+        "microstructure": { "title": "Virtual microstructure", "desc": "Generating a virtual specimen with Voronoi tessellation and voxel discretization for the finite-element model." },
+        "inverse": { "title": "Inverse analysis of the FRF", "desc": "Back-calculating the properties of each phase by fitting the simulated FRF to the measured one." }
+      }
+    },
+    "results": {
+      "title": "Key results",
+      "lead": "The headline numbers, taken directly from the final report.",
+      "cards": {
+        "pla": { "title": "PLA", "metric": "n ≈ 2.97", "desc": "The modulus follows a power law of void content with the same exponent (scatter < 1%) across four temperatures; about a 12% stiffness loss from −10 to 37.8 °C. Temperature shifts the level, not the shape." },
+        "asphalt": { "title": "Asphalt mixtures", "metric": "6 to 11× softer", "desc": "2S2P1D master curves fitted to 0.30% to 1.01% error. Stiffness drops 6 to 11× between −10 and 37.8 °C, and the void sensitivity grows with temperature (exponent ≈ 5 → ≈ 11.5)." },
+        "concrete": { "title": "Portland concrete", "metric": "n ≈ 3.42", "desc": "At 28 days the modulus falls with open porosity along a power law. Homogenization assuming isolated spherical pores under-predicts the observed drop." },
+        "irtUtm": { "title": "IRT vs UTM-30", "metric": "10 to 36% gap", "desc": "Impact resonance reads systematically higher than the quasi-static UTM-30, and is far less sensitive to temperature error (0.2 to 2.2%/°C against 2.1 to 7.1%/°C)." }
+      },
+      "figuresTitle": "From the report",
+      "figures": {
+        "voronoi": "Virtual microstructure generated by Voronoi tessellation",
+        "fem": "Finite-element model of the microstructure (KUBC / SUBC boundary conditions)",
+        "plaResults": "PLA: elastic modulus versus void content at four temperatures (IRT, UTM-30 and FEM)",
+        "asphaltResults": "Asphalt mixtures: 2S2P1D model fitted in the Cole-Cole plane"
+      }
+    },
+    "conclusions": {
+      "title": "Conclusions",
+      "items": {
+        "c1": "Void content lowers stiffness in all three materials, but the intensity of the drop depends on the matrix, on the architecture of the voids and on the temperature and frequency of the test.",
+        "c2": "Volume fraction alone captures the general trend, yet it does not explain the order-of-magnitude differences in sensitivity between the materials.",
+        "c3": "The non-destructive IRT agrees with established methods while being faster and far more robust to temperature error; the remaining differences trace back to frequency, strain level and position on the master curve.",
+        "c4": "Classical homogenization and inverse analysis reproduce the data only after calibration: their parameters are calibrated, not independently measured, a limitation the work makes explicit."
+      }
+    },
+    "docs": {
+      "title": "Full report",
+      "lead": "Read the complete work, with all methods, data and references.",
+      "pdf": "Report (PDF)",
+      "docx": "Editable Word (.docx)",
+      "note": "Latest corrected version (December 2026), in Portuguese · PDF ~5.6 MB, 96 pp."
     }
   },
   "contact": {

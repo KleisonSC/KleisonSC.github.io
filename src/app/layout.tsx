@@ -31,7 +31,7 @@ const orbitron = Orbitron({
 });
 
 export const metadata: Metadata = {
-  title: "Kleison Silva — Civil Engineer",
+  title: "Kleison Silva · Civil Engineer",
   description:
     "Civil engineer specialized in pavement mechanics, materials science and computational modeling.",
 };

@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Kleison Silva — Engenheiro Civil",
+    "title": "Kleison Silva, Engenheiro Civil",
     "description": "Engenheiro civil especializado em mecânica de pavimentos, ciência dos materiais e modelagem computacional. Futuro doutorando na ÉTS Montréal."
   },
   "nav": {
     "home": "Início",
     "about": "Sobre",
     "projects": "Projetos",
+    "thesis": "TCC",
     "phd": "Doutorado",
     "contact": "Contato",
     "downloadCv": "Baixar CV"
@@ -14,7 +15,7 @@
   "home": {
     "name": "KLEISON SILVA",
     "tagline": "Engenheiro Civil · Mecânica de Pavimentos · Modelagem Computacional",
-    "subtitle": "Doutorando na ÉTS Montréal (a iniciar) — Inverno 2027",
+    "subtitle": "Doutorando na ÉTS Montréal (a iniciar), Inverno 2027",
     "viewProjects": "Ver projetos",
     "downloadCv": "Baixar CV",
     "highlights": {
@@ -95,12 +96,12 @@
         "desc": "Caracterização não destrutiva de materiais de pavimento por propagação de ondas ultrassônicas e análise da resposta em frequência."
       },
       "insa": {
-        "title": "Dupla Diplomação — Engenharia Civil e Urbana",
+        "title": "Dupla Diplomação, Engenharia Civil e Urbana",
         "org": "INSA Rennes · França",
         "desc": "Programa de engenharia em dupla diplomação que amplia o currículo brasileiro com uma especialização europeia em engenharia civil e urbana."
       },
       "master": {
-        "title": "Mestrado em Pesquisa — Engenharia de Projeto",
+        "title": "Mestrado em Pesquisa, Engenharia de Projeto",
         "org": "INSA Rennes · França",
         "desc": "Mestrado voltado à pesquisa, com foco em engenharia de projeto e métodos avançados de modelagem."
       },
@@ -110,18 +111,18 @@
         "desc": "Monitoramento estrutural de pavimentos rodoviários por técnicas não destrutivas (FWD), das campanhas de campo à interpretação das bacias de deflexão."
       },
       "phd": {
-        "title": "Doutorado — Avaliação Não Destrutiva de Pavimentos",
+        "title": "Doutorado, Avaliação Não Destrutiva de Pavimentos",
         "org": "ÉTS Montréal · Canadá",
         "desc": "Pesquisa de doutorado sobre auscultação por FWD de pavimentos municipais, incluindo materiais reciclados a frio e efeitos de gelo-degelo."
       }
     },
     "terminal": {
       "title": "Terminal",
-      "hint": "Um shell interativo — tente 'help', 'whoami' ou 'projects'.",
+      "hint": "Um shell interativo, tente 'help', 'whoami' ou 'projects'.",
       "welcome": "Bem-vindo. Este é um currículo interativo em linha de comando.",
-      "whoami": "Kleison Silva Carvalho — engenheiro civil · mecânica de pavimentos · modelagem computacional. Atualmente entre Brasil, França e (em breve) Canadá.",
-      "phd": "Início no inverno de 2027 na ÉTS Montréal — avaliação não destrutiva de pavimentos municipais (FWD, materiais reciclados a frio, gelo-degelo).",
-      "sudo": "boa tentativa. permissão negada — mas admiro a curiosidade.",
+      "whoami": "Kleison Silva Carvalho, engenheiro civil · mecânica de pavimentos · modelagem computacional. Atualmente entre Brasil, França e (em breve) Canadá.",
+      "phd": "Início no inverno de 2027 na ÉTS Montréal, avaliação não destrutiva de pavimentos municipais (FWD, materiais reciclados a frio, gelo-degelo).",
+      "sudo": "boa tentativa. permissão negada, mas admiro a curiosidade.",
       "notFound": "comando não encontrado. digite 'help'."
     }
   },
@@ -182,10 +183,10 @@
   "phd": {
     "metaTitle": "Doutorado",
     "kicker": "// doutorado",
-    "title": "Pesquisa de Doutorado — ÉTS Montréal",
+    "title": "Pesquisa de Doutorado, ÉTS Montréal",
     "subtitle": "Avaliação Não Destrutiva de Pavimentos Municipais",
     "status": "Início no inverno de 2027",
-    "description": "As redes viárias municipais são uma infraestrutura crítica cujo desempenho afeta diretamente a mobilidade. No Québec, o envelhecimento dos pavimentos e as condições climáticas rigorosas tornam essenciais melhores métodos de diagnóstico para planejar a reabilitação. Este projeto foca em técnicas de auscultação não destrutiva — em particular o deflectômetro de impacto (FWD) — para caracterizar melhor o comportamento estrutural de pavimentos municipais, incluindo materiais reciclados a frio (grave-emulsão, betume espumado). As variações de temperatura em profundidade e os ciclos de gelo-degelo são considerados para aprimorar a interpretação e apoiar a tomada de decisão.",
+    "description": "As redes viárias municipais são uma infraestrutura crítica cujo desempenho afeta diretamente a mobilidade. No Québec, o envelhecimento dos pavimentos e as condições climáticas rigorosas tornam essenciais melhores métodos de diagnóstico para planejar a reabilitação. Este projeto foca em técnicas de auscultação não destrutiva, em particular o deflectômetro de impacto (FWD), para caracterizar melhor o comportamento estrutural de pavimentos municipais, incluindo materiais reciclados a frio (grave-emulsão, betume espumado). As variações de temperatura em profundidade e os ciclos de gelo-degelo são considerados para aprimorar a interpretação e apoiar a tomada de decisão.",
     "axes": {
       "title": "Eixos de Pesquisa",
       "fwd": {
@@ -241,13 +242,97 @@
     },
     "log": {
       "title": "Registro / Atualizações",
-      "hint": "Um changelog contínuo da pesquisa — mais recentes primeiro.",
+      "hint": "Um changelog contínuo da pesquisa, mais recentes primeiro.",
       "tags": {
         "milestone": "Marco",
         "reading": "Leitura",
         "experiment": "Experimento",
         "writing": "Redação"
       }
+    }
+  },
+  "thesis": {
+    "metaTitle": "Trabalho de Conclusão de Curso",
+    "kicker": "// trabalho de conclusão de curso",
+    "title": "Influência dos Vazios nas Propriedades de Rigidez dos Materiais",
+    "subtitle": "Trabalho de Conclusão de Curso (TCC), Engenharia Civil, Universidade Federal do Ceará, 2026.",
+    "intro": {
+      "advisor": "Orientador: Prof. Dr. Lucas Babadopulos · UFC · defendido em dezembro de 2026",
+      "context": "Todo material real contém vazios, deixados pela compactação, pela cura ou pela impressão 3D, e esses vazios reduzem sua rigidez. O intrigante é que a sensibilidade muda muito de um material para outro: um ponto percentual a mais de vazios pode custar cerca de um por cento do módulo em um caso e mais de dez por cento em outro. A quantidade de vazios, sozinha, não explica essa diferença de uma ordem de grandeza, e é ela que este trabalho procura entender.",
+      "objectiveLabel": "Objetivo",
+      "objective": "Analisar a influência dos vazios no módulo de elasticidade de misturas asfálticas, concreto Portland e PLA impresso em 3D, por meio de uma abordagem integrada que combina ensaios não destrutivos, modelos de homogeneização e simulação numérica por elementos finitos.",
+      "materialsTitle": "Materiais estudados"
+    },
+    "materials": {
+      "asphalt": {
+        "title": "Misturas asfálticas",
+        "tag": "Termo-viscoelástico",
+        "desc": "Vazios originados da compactação; o comportamento termo-viscoelástico é descrito pelo modelo 2S2P1D e pela superposição tempo-temperatura."
+      },
+      "concrete": {
+        "title": "Concreto Portland",
+        "tag": "Quase-frágil",
+        "desc": "Porosidade aberta medida pelo método da massa saturada; a referência heterogênea clássica, formada por pasta e agregados."
+      },
+      "pla": {
+        "title": "PLA impresso em 3D",
+        "tag": "Polímero",
+        "desc": "Vazios controlados diretamente pelo percentual de preenchimento da impressão, o que faz do PLA um material de referência quase homogêneo."
+      }
+    },
+    "methodology": {
+      "title": "Metodologia",
+      "lead": "Nove animações curtas percorrem o estudo, da teoria de base, passando pela campanha experimental, até a modelagem numérica. Escolha uma etapa para reproduzi-la.",
+      "ptNote": "As animações estão em português.",
+      "phases": {
+        "theory": "Base teórica",
+        "experimental": "Campanha experimental",
+        "numerical": "Modelagem numérica"
+      },
+      "steps": {
+        "porosity": { "title": "Porosidade e rigidez efetiva", "desc": "Como a fração de vazios reduz a rigidez efetiva de um material, a questão em torno da qual todo o estudo gira." },
+        "homogenization": { "title": "Modelos de homogeneização", "desc": "Limites e estimativas clássicas (Voigt, Reuss, Hirsch e Mackenzie) que preveem o módulo de um compósito a partir das propriedades de suas fases." },
+        "viscoelasticity": { "title": "Comportamento viscoelástico", "desc": "Por que a rigidez do asfalto depende do tempo de carregamento e da temperatura, expressa pelo módulo complexo e pelo ângulo de fase." },
+        "model2s2p1d": { "title": "Dos modelos simples ao 2S2P1D", "desc": "A construção que parte de elementos de mola e amortecedor até o modelo reológico 2S2P1D usado para as misturas." },
+        "tts": { "title": "Superposição tempo-temperatura", "desc": "A reunião das isotermas em uma única curva mestra por meio do princípio da superposição tempo-temperatura." },
+        "irt": { "title": "Ensaio de ressonância por impacto (IRT)", "desc": "Um ensaio rápido e não destrutivo que obtém o módulo dinâmico do corpo de prova a partir de sua resposta ressonante a um impacto." },
+        "signals": { "title": "Aquisição e tratamento dos sinais", "desc": "O registro dos sinais de impacto e seu tratamento até a função de resposta em frequência (FRF)." },
+        "microstructure": { "title": "Microestrutura virtual", "desc": "A geração de um corpo de prova virtual por tesselação de Voronoi e discretização em voxels para o modelo de elementos finitos." },
+        "inverse": { "title": "Análise inversa da FRF", "desc": "A retroanálise das propriedades de cada fase pelo ajuste da FRF simulada à medida." }
+      }
+    },
+    "results": {
+      "title": "Principais resultados",
+      "lead": "Os números de destaque, extraídos diretamente do relatório final.",
+      "cards": {
+        "pla": { "title": "PLA", "metric": "n ≈ 2,97", "desc": "O módulo segue uma lei de potência do volume de vazios com o mesmo expoente (dispersão < 1%) nas quatro temperaturas; cerca de 12% de perda de rigidez entre −10 e 37,8 °C. A temperatura desloca o nível, não a forma." },
+        "asphalt": { "title": "Misturas asfálticas", "metric": "6 a 11× mais mole", "desc": "Curvas mestras 2S2P1D ajustadas com erro de 0,30% a 1,01%. A rigidez cai de 6 a 11× entre −10 e 37,8 °C, e a sensibilidade aos vazios cresce com a temperatura (expoente ≈ 5 → ≈ 11,5)." },
+        "concrete": { "title": "Concreto Portland", "metric": "n ≈ 3,42", "desc": "Aos 28 dias o módulo diminui com a porosidade aberta segundo uma lei de potência. A homogeneização com poros esféricos isolados subestima a redução observada." },
+        "irtUtm": { "title": "IRT vs UTM-30", "metric": "10 a 36% de diferença", "desc": "A ressonância por impacto fornece valores sistematicamente maiores que o ensaio quase-estático da UTM-30 e é muito menos sensível a erro de temperatura (0,2% a 2,2%/°C contra 2,1% a 7,1%/°C)." }
+      },
+      "figuresTitle": "Do relatório",
+      "figures": {
+        "voronoi": "Microestrutura virtual gerada por tesselação de Voronoi",
+        "fem": "Modelo de elementos finitos da microestrutura (condições de contorno KUBC / SUBC)",
+        "plaResults": "PLA: módulo de elasticidade em função do volume de vazios em quatro temperaturas (IRT, UTM-30 e FEM)",
+        "asphaltResults": "Misturas asfálticas: ajuste do modelo 2S2P1D no plano Cole-Cole"
+      }
+    },
+    "conclusions": {
+      "title": "Conclusões",
+      "items": {
+        "c1": "O aumento do volume de vazios reduz a rigidez nos três materiais, mas a intensidade da redução depende da matriz, da arquitetura dos vazios e das condições de temperatura e frequência do ensaio.",
+        "c2": "A fração volumétrica, sozinha, capta a tendência geral, mas não explica as diferenças de uma ordem de grandeza na sensibilidade entre os materiais.",
+        "c3": "O IRT, não destrutivo, concorda com os métodos consagrados sendo mais rápido e muito mais robusto a erro de temperatura; as diferenças remanescentes remetem à frequência, ao nível de deformação e à posição na curva mestra.",
+        "c4": "A homogeneização clássica e a análise inversa reproduzem os dados apenas após calibração: seus parâmetros são calibrados, e não medidos de forma independente, limitação que o trabalho torna explícita."
+      }
+    },
+    "docs": {
+      "title": "Relatório completo",
+      "lead": "Leia o trabalho completo, com toda a metodologia, os dados e as referências.",
+      "pdf": "Relatório (PDF)",
+      "docx": "Word editável (.docx)",
+      "note": "Versão corrigida mais recente (dezembro de 2026), em português · PDF ~5,6 MB, 96 pág."
     }
   },
   "contact": {

@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Kleison Silva — Ingénieur Civil",
+    "title": "Kleison Silva, Ingénieur Civil",
     "description": "Ingénieur civil spécialisé en mécanique des chaussées, science des matériaux et modélisation numérique. Futur doctorant à l'ÉTS Montréal."
   },
   "nav": {
     "home": "Accueil",
     "about": "À propos",
     "projects": "Projets",
+    "thesis": "PFE",
     "phd": "Doctorat",
     "contact": "Contact",
     "downloadCv": "Télécharger le CV"
@@ -14,7 +15,7 @@
   "home": {
     "name": "KLEISON SILVA",
     "tagline": "Ingénieur Civil · Mécanique des Chaussées · Modélisation Numérique",
-    "subtitle": "Doctorant à l'ÉTS Montréal (à venir) — Hiver 2027",
+    "subtitle": "Doctorant à l'ÉTS Montréal (à venir), Hiver 2027",
     "viewProjects": "Voir les projets",
     "downloadCv": "Télécharger le CV",
     "highlights": {
@@ -95,12 +96,12 @@
         "desc": "Caractérisation non destructive des matériaux de chaussée par propagation d'ondes ultrasonores et analyse de la réponse fréquentielle."
       },
       "insa": {
-        "title": "Double Diplôme — Génie Civil et Urbain",
+        "title": "Double Diplôme, Génie Civil et Urbain",
         "org": "INSA Rennes · France",
         "desc": "Programme d'ingénierie en double diplôme prolongeant le cursus brésilien par une spécialisation européenne en génie civil et urbain."
       },
       "master": {
-        "title": "Master Recherche — Ingénierie de Conception",
+        "title": "Master Recherche, Ingénierie de Conception",
         "org": "INSA Rennes · France",
         "desc": "Master orienté recherche axé sur l'ingénierie de conception et les méthodes de modélisation avancées."
       },
@@ -110,18 +111,18 @@
         "desc": "Suivi structurel de chaussées routières par techniques non destructives (FWD), des campagnes de terrain à l'interprétation des bassins de déflexion."
       },
       "phd": {
-        "title": "Doctorat — Évaluation Non Destructive des Chaussées",
+        "title": "Doctorat, Évaluation Non Destructive des Chaussées",
         "org": "ÉTS Montréal · Canada",
         "desc": "Recherche doctorale sur l'auscultation par FWD des chaussées municipales, incluant les matériaux recyclés à froid et les effets du gel-dégel."
       }
     },
     "terminal": {
       "title": "Terminal",
-      "hint": "Un shell interactif — essayez 'help', 'whoami' ou 'projects'.",
+      "hint": "Un shell interactif, essayez 'help', 'whoami' ou 'projects'.",
       "welcome": "Bienvenue. Ceci est un CV interactif en ligne de commande.",
-      "whoami": "Kleison Silva Carvalho — ingénieur civil · mécanique des chaussées · modélisation numérique. Actuellement entre le Brésil, la France et (bientôt) le Canada.",
-      "phd": "Début à l'hiver 2027 à l'ÉTS Montréal — évaluation non destructive des chaussées municipales (FWD, matériaux recyclés à froid, gel-dégel).",
-      "sudo": "bien tenté. permission refusée — mais j'admire la curiosité.",
+      "whoami": "Kleison Silva Carvalho, ingénieur civil · mécanique des chaussées · modélisation numérique. Actuellement entre le Brésil, la France et (bientôt) le Canada.",
+      "phd": "Début à l'hiver 2027 à l'ÉTS Montréal, évaluation non destructive des chaussées municipales (FWD, matériaux recyclés à froid, gel-dégel).",
+      "sudo": "bien tenté. permission refusée, mais j'admire la curiosité.",
       "notFound": "commande introuvable. tapez 'help'."
     }
   },
@@ -182,10 +183,10 @@
   "phd": {
     "metaTitle": "Doctorat",
     "kicker": "// doctorat",
-    "title": "Recherche Doctorale — ÉTS Montréal",
+    "title": "Recherche Doctorale, ÉTS Montréal",
     "subtitle": "Évaluation Non Destructive des Chaussées Municipales",
     "status": "Début à l'hiver 2027",
-    "description": "Les réseaux routiers municipaux constituent une infrastructure critique dont la performance influe directement sur la mobilité. Au Québec, le vieillissement des chaussées et les conditions climatiques rigoureuses rendent essentielles de meilleures méthodes de diagnostic pour planifier la réhabilitation. Ce projet porte sur les techniques d'auscultation non destructive — en particulier le déflectomètre à masse tombante (FWD) — afin de mieux caractériser le comportement structurel des chaussées municipales, y compris les matériaux recyclés à froid (grave-émulsion, bitume moussé). Les variations de température en profondeur et les cycles de gel-dégel sont pris en compte pour améliorer l'interprétation et appuyer la prise de décision.",
+    "description": "Les réseaux routiers municipaux constituent une infrastructure critique dont la performance influe directement sur la mobilité. Au Québec, le vieillissement des chaussées et les conditions climatiques rigoureuses rendent essentielles de meilleures méthodes de diagnostic pour planifier la réhabilitation. Ce projet porte sur les techniques d'auscultation non destructive, en particulier le déflectomètre à masse tombante (FWD), afin de mieux caractériser le comportement structurel des chaussées municipales, y compris les matériaux recyclés à froid (grave-émulsion, bitume moussé). Les variations de température en profondeur et les cycles de gel-dégel sont pris en compte pour améliorer l'interprétation et appuyer la prise de décision.",
     "axes": {
       "title": "Axes de Recherche",
       "fwd": {
@@ -241,13 +242,97 @@
     },
     "log": {
       "title": "Journal / Mises à jour",
-      "hint": "Un journal des évolutions de la recherche — les plus récentes en premier.",
+      "hint": "Un journal des évolutions de la recherche, les plus récentes en premier.",
       "tags": {
         "milestone": "Jalon",
         "reading": "Lecture",
         "experiment": "Expérience",
         "writing": "Rédaction"
       }
+    }
+  },
+  "thesis": {
+    "metaTitle": "Projet de fin d'études",
+    "kicker": "// projet de fin d'études",
+    "title": "Influence des vides sur la rigidité des matériaux",
+    "subtitle": "Projet de fin d'études (TCC), Génie civil, Universidade Federal do Ceará, 2026.",
+    "intro": {
+      "advisor": "Encadrant : Prof. Dr. Lucas Babadopulos · UFC · soutenu en décembre 2026",
+      "context": "Tout matériau réel contient des vides, laissés par le compactage, par la cure ou par l'impression 3D, et ces vides abaissent sa rigidité. Le paradoxe est que la sensibilité varie énormément d'un matériau à l'autre : un point de pourcentage de vides en plus peut coûter environ un pour cent du module dans un cas et plus de dix pour cent dans un autre. La teneur en vides, à elle seule, n'explique pas cet écart d'un ordre de grandeur, et c'est lui que ce travail cherche à comprendre.",
+      "objectiveLabel": "Objectif",
+      "objective": "Analyser l'influence des vides sur le module d'élasticité des enrobés bitumineux, du béton Portland et du PLA imprimé en 3D, par une approche intégrée combinant essais non destructifs, modèles d'homogénéisation et simulation par éléments finis.",
+      "materialsTitle": "Matériaux étudiés"
+    },
+    "materials": {
+      "asphalt": {
+        "title": "Enrobés bitumineux",
+        "tag": "Thermo-viscoélastique",
+        "desc": "Vides issus du compactage ; le comportement thermo-viscoélastique est décrit par le modèle 2S2P1D et la superposition temps-température."
+      },
+      "concrete": {
+        "title": "Béton Portland",
+        "tag": "Quasi-fragile",
+        "desc": "Porosité ouverte mesurée par la méthode de la masse saturée ; la référence hétérogène classique, formée d'une pâte et de granulats."
+      },
+      "pla": {
+        "title": "PLA imprimé en 3D",
+        "tag": "Polymère",
+        "desc": "Vides fixés directement par le taux de remplissage de l'impression, ce qui fait du PLA un matériau de référence presque homogène."
+      }
+    },
+    "methodology": {
+      "title": "Méthodologie",
+      "lead": "Neuf courtes animations parcourent l'étude, de la théorie sous-jacente à la campagne expérimentale, puis à la modélisation numérique. Choisissez une étape pour la lancer.",
+      "ptNote": "Les animations sont en portugais.",
+      "phases": {
+        "theory": "Cadre théorique",
+        "experimental": "Campagne expérimentale",
+        "numerical": "Modélisation numérique"
+      },
+      "steps": {
+        "porosity": { "title": "Porosité et rigidité effective", "desc": "Comment la fraction de vides abaisse la rigidité effective d'un matériau, la question autour de laquelle toute l'étude s'articule." },
+        "homogenization": { "title": "Modèles d'homogénéisation", "desc": "Bornes et estimations classiques (Voigt, Reuss, Hirsch et Mackenzie) qui prédisent le module d'un composite à partir des propriétés de ses phases." },
+        "viscoelasticity": { "title": "Comportement viscoélastique", "desc": "Pourquoi la rigidité de l'enrobé dépend du temps de chargement et de la température, exprimée par le module complexe et l'angle de phase." },
+        "model2s2p1d": { "title": "Des modèles simples au 2S2P1D", "desc": "La construction, des éléments ressort-amortisseur jusqu'au modèle rhéologique 2S2P1D utilisé pour les enrobés." },
+        "tts": { "title": "Superposition temps-température", "desc": "Le regroupement des isothermes en une seule courbe maîtresse grâce au principe de superposition temps-température." },
+        "irt": { "title": "Essai de résonance par impact (IRT)", "desc": "Un essai rapide et non destructif qui déduit le module dynamique de l'éprouvette de sa réponse résonante à un impact." },
+        "signals": { "title": "Acquisition et traitement des signaux", "desc": "L'enregistrement des signaux d'impact et leur traitement jusqu'à la fonction de réponse en fréquence (FRF)." },
+        "microstructure": { "title": "Microstructure virtuelle", "desc": "La génération d'une éprouvette virtuelle par tessellation de Voronoï et discrétisation en voxels pour le modèle éléments finis." },
+        "inverse": { "title": "Analyse inverse de la FRF", "desc": "Le calcul inverse des propriétés de chaque phase par ajustement de la FRF simulée à la mesure." }
+      }
+    },
+    "results": {
+      "title": "Résultats principaux",
+      "lead": "Les chiffres marquants, tirés directement du rapport final.",
+      "cards": {
+        "pla": { "title": "PLA", "metric": "n ≈ 2,97", "desc": "Le module suit une loi de puissance de la teneur en vides avec le même exposant (dispersion < 1 %) aux quatre températures ; environ 12 % de perte de rigidité entre −10 et 37,8 °C. La température déplace le niveau, pas la forme." },
+        "asphalt": { "title": "Enrobés bitumineux", "metric": "6 à 11× plus souple", "desc": "Courbes maîtresses 2S2P1D ajustées à 0,30 à 1,01 % d'erreur. La rigidité chute de 6 à 11× entre −10 et 37,8 °C, et la sensibilité aux vides croît avec la température (exposant ≈ 5 → ≈ 11,5)." },
+        "concrete": { "title": "Béton Portland", "metric": "n ≈ 3,42", "desc": "À 28 jours, le module décroît avec la porosité ouverte selon une loi de puissance. L'homogénéisation à pores sphériques isolés sous-estime la chute observée." },
+        "irtUtm": { "title": "IRT vs UTM-30", "metric": "10 à 36 % d'écart", "desc": "La résonance par impact donne des valeurs systématiquement plus élevées que l'essai quasi-statique de l'UTM-30, et est bien moins sensible à l'erreur de température (0,2 à 2,2 %/°C contre 2,1 à 7,1 %/°C)." }
+      },
+      "figuresTitle": "Issues du rapport",
+      "figures": {
+        "voronoi": "Microstructure virtuelle générée par tessellation de Voronoï",
+        "fem": "Modèle éléments finis de la microstructure (conditions aux limites KUBC / SUBC)",
+        "plaResults": "PLA : module d'élasticité en fonction de la teneur en vides à quatre températures (IRT, UTM-30 et FEM)",
+        "asphaltResults": "Enrobés bitumineux : ajustement du modèle 2S2P1D dans le plan Cole-Cole"
+      }
+    },
+    "conclusions": {
+      "title": "Conclusions",
+      "items": {
+        "c1": "L'augmentation de la teneur en vides abaisse la rigidité des trois matériaux, mais l'intensité de la chute dépend de la matrice, de l'architecture des vides et des conditions de température et de fréquence de l'essai.",
+        "c2": "La fraction volumique seule capte la tendance générale, mais n'explique pas les écarts d'un ordre de grandeur dans la sensibilité entre les matériaux.",
+        "c3": "L'IRT, non destructif, concorde avec les méthodes établies tout en étant plus rapide et bien plus robuste à l'erreur de température ; les écarts restants renvoient à la fréquence, au niveau de déformation et à la position sur la courbe maîtresse.",
+        "c4": "L'homogénéisation classique et l'analyse inverse ne reproduisent les données qu'après calibration : leurs paramètres sont calibrés, et non mesurés de façon indépendante, une limite que le travail rend explicite."
+      }
+    },
+    "docs": {
+      "title": "Rapport complet",
+      "lead": "Lisez le travail complet, avec toute la méthodologie, les données et les références.",
+      "pdf": "Rapport (PDF)",
+      "docx": "Word modifiable (.docx)",
+      "note": "Dernière version corrigée (décembre 2026), en portugais · PDF ~5,6 Mo, 96 p."
     }
   },
   "contact": {

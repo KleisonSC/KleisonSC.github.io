@@ -99,7 +99,7 @@ export function Terminal() {
             <span className="h-2.5 w-2.5 rounded-full bg-[#ffbd2e]" />
             <span className="h-2.5 w-2.5 rounded-full bg-green-acid" />
             <span className="ml-2 text-[0.65rem] text-text-muted">
-              kleison@portfolio — zsh
+              kleison@portfolio · zsh
             </span>
           </div>
 

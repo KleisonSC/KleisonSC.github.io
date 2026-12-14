@@ -8,7 +8,7 @@ export function Logo() {
   return (
     <Link
       href="/"
-      aria-label="Kleison Silva — home"
+      aria-label="Kleison Silva, home"
       className="group inline-flex items-baseline gap-1 font-logo text-sm tracking-[0.25em] text-text-primary"
     >
       <GlitchText

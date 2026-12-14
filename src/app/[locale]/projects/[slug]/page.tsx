@@ -22,7 +22,7 @@ export async function generateMetadata({
   if (!project) return {};
   const t = await getTranslations({ locale, namespace: "projects" });
   return {
-    title: `${t(`items.${slug}.title`)} — Kleison Silva`,
+    title: `${t(`items.${slug}.title`)} · Kleison Silva`,
     description: t(`items.${slug}.summary`),
   };
 }
