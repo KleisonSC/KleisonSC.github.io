@@ -75,8 +75,22 @@ export const figures = [
 /** Synthesis points shown in the conclusions block. */
 export const conclusionKeys = ["c1", "c2", "c3", "c4"] as const;
 
-/** Downloadable documents (served from /public/tcc/docs). */
+/**
+ * Downloadable documents. The base /tcc/docs folder holds the Portuguese
+ * original; a localized report, when it exists, lives under
+ * /tcc/docs/<locale>/ with the same filenames. A locale not listed in
+ * `localizedDocLocales` serves the Portuguese file (the download note already
+ * states the language).
+ */
 export const thesisDocs = {
-  pdf: "/tcc/docs/TCC_Kleison_Silva_2026.pdf",
-  docx: "/tcc/docs/TCC_Kleison_Silva_2026.docx",
+  dir: "/tcc/docs",
+  pdf: "TCC_Kleison_Silva_2026.pdf",
+  docx: "TCC_Kleison_Silva_2026.docx",
 };
+
+/**
+ * Locales that ship their own translated report under /tcc/docs/<locale>/.
+ * Empty for now: the thesis is written in Portuguese, so every locale serves
+ * the Portuguese file until a translation is produced.
+ */
+export const localizedDocLocales: string[] = [];

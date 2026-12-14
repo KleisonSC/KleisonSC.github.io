@@ -1,14 +1,22 @@
 "use client";
 
-import { useTranslations } from "next-intl";
-import { thesisDocs } from "@/data/thesis";
+import { useLocale, useTranslations } from "next-intl";
+import { thesisDocs, localizedDocLocales } from "@/data/thesis";
 import { asset } from "@/lib/asset";
 import { DownloadIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/Reveal";
 
-/** Download the full report — PDF and editable Word, served from /public. */
+/** Download the full report, PDF and editable Word, served from /public. */
 export function ThesisDocs() {
   const t = useTranslations("thesis.docs");
+  const locale = useLocale();
+
+  // Serve the locale's own report when one exists, else the Portuguese
+  // original. The download note already states the document language.
+  const hasOwnDoc = localizedDocLocales.includes(locale);
+  const docDir = hasOwnDoc ? `${thesisDocs.dir}/${locale}` : thesisDocs.dir;
+  const pdfPath = `${docDir}/${thesisDocs.pdf}`;
+  const docxPath = `${docDir}/${thesisDocs.docx}`;
 
   return (
     <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
@@ -21,7 +29,7 @@ export function ThesisDocs() {
 
           <div className="mt-6 flex flex-wrap gap-4">
             <a
-              href={asset(thesisDocs.pdf)}
+              href={asset(pdfPath)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded bg-purple-neon px-5 py-2.5 text-sm font-medium text-bg-primary transition-all hover:bg-purple-neon/90 hover:box-glow-purple"
@@ -30,7 +38,7 @@ export function ThesisDocs() {
               {t("pdf")}
             </a>
             <a
-              href={asset(thesisDocs.docx)}
+              href={asset(docxPath)}
               download
               className="inline-flex items-center gap-2 rounded border border-green-acid/60 px-5 py-2.5 text-sm font-medium text-green-acid transition-all hover:bg-green-acid/10 hover:box-glow-green"
             >
