@@ -93,4 +93,4 @@ export const thesisDocs = {
  * Empty for now: the thesis is written in Portuguese, so every locale serves
  * the Portuguese file until a translation is produced.
  */
-export const localizedDocLocales: string[] = [];
+export const localizedDocLocales: string[] = ["en", "es", "fr"];
